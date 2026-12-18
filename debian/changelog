@@ -4,7 +4,7 @@ cm4all-myproxy (0.38) unstable; urgency=low
   * don't interpret continuation frames of large packets (16 MiB) as commands
   * reject INIT_DB and CHANGE_USER packets which do not fit into the buffer
 
- --   
+ -- Max Kellermann <max.kellermann@ionos.com>  Fri, 18 Dec 2026 12:10:02 +0100
 
 cm4all-myproxy (0.37) unstable; urgency=low
 
